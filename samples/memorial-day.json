@@ -1,0 +1,30 @@
+{
+  "loans": [
+    {
+      "loan_id": "RS-1002",
+      "transaction_type": "refinance",
+      "principal_dwelling": true,
+      "same_creditor": false,
+      "consummation_date": "2026-05-22",
+      "material_disclosures_date": "2026-05-22",
+      "consumers": [
+        {
+          "id": "C1",
+          "notice_delivered_date": "2026-05-22",
+          "copies": 2,
+          "electronic": false
+        },
+        {
+          "id": "C2",
+          "notice_delivered_date": "2026-05-22",
+          "copies": 2,
+          "electronic": false
+        }
+      ],
+      "disclosed_expiration_date": "2026-05-26",
+      "disbursement_date": "2026-05-27",
+      "disbursed_to_escrow": false,
+      "waiver_signed_by_all": false
+    }
+  ]
+}

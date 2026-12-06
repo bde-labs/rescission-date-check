@@ -1,0 +1,93 @@
+{
+  "loans": [
+    {
+      "loan_id": "RS-1003",
+      "transaction_type": "purchase",
+      "principal_dwelling": true,
+      "consummation_date": "2026-11-19",
+      "material_disclosures_date": "2026-11-19",
+      "consumers": [
+        {
+          "id": "C1",
+          "notice_delivered_date": "2026-11-19",
+          "copies": 2,
+          "electronic": false
+        },
+        {
+          "id": "C2",
+          "notice_delivered_date": "2026-11-19",
+          "copies": 2,
+          "electronic": false
+        }
+      ],
+      "disclosed_expiration_date": "2026-11-23",
+      "disbursement_date": "2026-11-24",
+      "disbursed_to_escrow": false,
+      "waiver_signed_by_all": false
+    },
+    {
+      "loan_id": "RS-1004",
+      "transaction_type": "refinance",
+      "principal_dwelling": true,
+      "same_creditor": true,
+      "consummation_date": "2026-11-19",
+      "material_disclosures_date": "2026-11-19",
+      "consumers": [
+        {
+          "id": "C1",
+          "notice_delivered_date": "2026-11-19",
+          "copies": 2,
+          "electronic": false
+        },
+        {
+          "id": "C2",
+          "notice_delivered_date": "2026-11-19",
+          "copies": 2,
+          "electronic": false
+        }
+      ],
+      "disclosed_expiration_date": "2026-11-23",
+      "disbursement_date": "2026-11-24",
+      "disbursed_to_escrow": false,
+      "waiver_signed_by_all": false,
+      "amounts": {
+        "new_amount_financed": "51000.00",
+        "unpaid_principal": "49800.00",
+        "earned_unpaid_finance_charge": "200.00",
+        "refinance_costs": "1000.00"
+      }
+    },
+    {
+      "loan_id": "RS-1005",
+      "transaction_type": "refinance",
+      "principal_dwelling": true,
+      "same_creditor": true,
+      "consummation_date": "2026-11-19",
+      "material_disclosures_date": "2026-11-19",
+      "consumers": [
+        {
+          "id": "C1",
+          "notice_delivered_date": "2026-11-19",
+          "copies": 2,
+          "electronic": false
+        },
+        {
+          "id": "C2",
+          "notice_delivered_date": "2026-11-19",
+          "copies": 2,
+          "electronic": false
+        }
+      ],
+      "disclosed_expiration_date": "2026-11-23",
+      "disbursement_date": "2026-11-24",
+      "disbursed_to_escrow": false,
+      "waiver_signed_by_all": false,
+      "amounts": {
+        "new_amount_financed": "51000.00",
+        "unpaid_principal": "49800.00",
+        "earned_unpaid_finance_charge": "200.00",
+        "refinance_costs": "400.00"
+      }
+    }
+  ]
+}
